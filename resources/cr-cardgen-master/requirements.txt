@@ -1,0 +1,8 @@
+certifi
+chardet
+idna
+Pillow
+pngquant
+PyYAML
+requests
+urllib3
